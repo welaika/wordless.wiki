@@ -1,1 +1,1 @@
-* [Make Wordless work with rbenv][rbenv-setup]
+* [[Making Wordless work with rbenv]]
