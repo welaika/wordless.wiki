@@ -1,1 +1,1 @@
-Welcome to the wordless wiki!
+* [Make Wordless work with rbenv][rbenv-setup]
