@@ -5,7 +5,7 @@
 #!/usr/bin/env bash
 export RBENV_ROOT="PASTE-YOUR-RBENV-ROOT-HERE"                                                                                                                     
 export PATH=/usr/local/bin:$RBENV_ROOT/shims:$PATH
-eval "$(rbenv init bash -)"
+eval "$(rbenv init -)"
 export RBENV_VERSION='PASTE-YOUR-PREFERRED-RUBY-VERSION-HERE'
 compass "$@"
 ```
@@ -16,7 +16,7 @@ compass "$@"
 #!/usr/bin/env bash
 export RBENV_ROOT="PASTE-YOUR-RBENV-ROOT-HERE"                                                                                                                     
 export PATH=/usr/local/bin:$RBENV_ROOT/shims:$PATH
-eval "$(rbenv init bash -)"
+eval "$(rbenv init -)"
 export RBENV_VERSION='PASTE-YOUR-PREFERRED-RUBY-VERSION-HERE'
 ruby "$@"
 ```
