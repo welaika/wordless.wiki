@@ -2,6 +2,10 @@
 
 Wordless is still in his alpha state, so it's working but not complete and subject to changes. Deploy a Wordless theme to your production site can be a little cucumbersome, mainly because the process is not (up to now, see issue [#59](https://github.com/welaika/wordless/issues/59)) automated.
 
+# Deploy using Wordless gem
+
+Since the creation of the [wordless](https://github.com/etienne/wordless_gem) gem, you can compile assets using the `compile` command from the gem.
+
 # Requirements
 
 You need to have `curl` installed to follow this guide.
