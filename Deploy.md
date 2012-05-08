@@ -6,6 +6,8 @@ Wordless is still in his alpha state, so it's working but not complete and subje
 
 Since the creation of the [wordless](https://github.com/etienne/wordless_gem) gem, you can compile assets using the `compile` command from the gem.
 
+This wiki page is useful only if you have an old Wordless version which does not have `compile_assets()` function ( introduced in commit [a676f2](https://github.com/welaika/wordless/commit/a676f2) on 20 March 2012 ).
+
 # Requirements
 
 You need to have `curl` installed to follow this guide.
