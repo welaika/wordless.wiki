@@ -1,5 +1,6 @@
-* [[Making Wordless work with rbenv]]
-
 * [[Deploy]]
+
+* [[Making Wordless work with Nginx]]
+* [[Making Wordless work with rbenv]]
 
 * [[Use Page Template feature]]
