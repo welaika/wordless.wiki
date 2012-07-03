@@ -1,4 +1,4 @@
-* Find your rbenv root (tipically `~/.rbenv`);
+* Find your rbenv root (typically `~/.rbenv`);
 * Create a `wordless_compass` file anywhere on your filesystem with the following content:
 
 ```bash
@@ -22,4 +22,4 @@ ruby "$@"
 ```
 
 * Make both files executable (`chmod +x wordless_compass wordless_ruby`);
-* Paste the path these two executables within the `config/initializers/wordless_preferences.php` config file;
+* Paste the path of these two executables into the `config/initializers/wordless_preferences.php` config file;
