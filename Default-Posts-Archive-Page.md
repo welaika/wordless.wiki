@@ -2,7 +2,7 @@ This article will summarize how to create a page in Wordless that shows only an 
 
 You cannot however use is_post_type_archive("post") so this strategy fails for the default post type. To get around this try the following:
 
-Creating a new page (let's say 'news').
+Create a new page (let's say 'news').
 
 Set the "Posts Page" in the backend under Settings > Reading > Front Page Displays to the page you created (in my case 'News')
 
