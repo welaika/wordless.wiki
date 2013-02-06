@@ -7,8 +7,8 @@ Creating a new page (let's say 'news').
 Set the "Posts Page" in the backend under Settings > Reading > Front Page Displays to the page you created (in my case 'News')
 
 In your index.php add a route that looks like
-
+```php
 } else if (is_home()) {
   render_view("posts/archive");
-
+```
 The `is_home()` method checks if this is the designated page you set in the backend and if it is it supplies a listing of all your posts.
