@@ -1,4 +1,4 @@
-* [[Deploy]]
+* [[Deploy]] **outdated**
 
 * [[Making Wordless work with Nginx]]
 * [[Making Wordless work with rbenv]]
