@@ -1,4 +1,4 @@
-* Find your rbenv root (typically `~/.rbenv`);
+* Find your rbenv root (typically `~/.rbenv`), *but use absolute paths*;
 * Create a `wordless_compass` file anywhere on your filesystem with the following content:
 
 ```bash
