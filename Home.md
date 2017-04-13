@@ -8,6 +8,6 @@
 
 * [[Deploy]] **outdated**
 * [[Making Wordless work with Nginx]]
-* [[Making Wordless work with rbenv]]
+* [Making Wordless work with rbenv](https://github.com/welaika/wordless/wiki/Making-Wordless-work-with-rbenv-%5BDEPRECATED%5D)
 * [[Default Posts Archive Page]]
 
