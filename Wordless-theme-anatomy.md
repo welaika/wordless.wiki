@@ -22,7 +22,7 @@ your_theme_dir
 ├── package.json
 ├── screenshot.png
 ├── style.css
-├── webpack.config.js
+├── webpack.config.coffee
 └── yarn.lock
 ```
 
@@ -216,10 +216,11 @@ Wordless has two different places where you want to put your assets:
 
 - Place all your custom, project related assets into `theme/assets/*`
 - Place all the static images and vendor assets (i.e. vendor JS plugins) into `assets/*`
+- Since you are backed by Webpack, you can use NPM to import new dependencies following a completely standard approach
 
 ### The Fast Way
 
-- jQuery is included by default for you
+- jQuery is included by default for you (not aliased to `$` though)
 - write your sass in `theme/assets/stylesheets/screen.sass`
 - write your coffeescript in `theme/assets/javascripts/application.js.coffee`
 
