@@ -224,4 +224,4 @@ Wordless has two different places where you want to put your assets:
 - write your sass in `theme/assets/stylesheets/screen.sass`
 - write your coffeescript in `theme/assets/javascripts/application.js.coffee`
 
-and all will automagically works! :) [The *long way* follows](theme-anatomy-custom-and-vendor-assets)
+and all will automagically work! :) [The *long way* follows](theme-anatomy-custom-and-vendor-assets)
