@@ -1,4 +1,9 @@
-# Current
+# Documentation
+
+Please, refer to https://wordless.readthedocs.io for full documentation.
+Older wiki pages follow for archaeological purpose 🦖🦕
+
+# Wordless < 2
 
 * [[How does it works]] - Basic concepts
 * [[Wordless theme anatomy]] - Sructure and conventions
