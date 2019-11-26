@@ -3,7 +3,7 @@
 Please, refer to https://wordless.readthedocs.io for full documentation.
 Older wiki pages follow for archaeological purpose 🦖🦕
 
-# Wordless < 3.0.0 > 2
+# Wordless < 3.0.0 >= 2
 
 * Need to write a couple of things about the changes. WIP.
 
